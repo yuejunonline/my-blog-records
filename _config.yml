@@ -100,10 +100,10 @@ theme: fluid
 
 # Deployment
 ## Docs: https://hexo.io/docs/one-command-deployment
-# deploy:
-#  type: git
-#  repo: git@github.com:yuejunonline/my-blog-records.git
-#  branch: main
+deploy:
+  type: git
+  repo: git@github.com:yuejunonline/yuejunonline.github.io.git
+  branch: master
 # Fluid 配置文件覆盖功能
 fluid:
   _overwrite: true
