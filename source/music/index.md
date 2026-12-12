@@ -88,11 +88,18 @@ comments: true
         cover: 'https://img.friend8.online/2026/04/cb5de8ccd54c90033a1cfb222718f0f1.jpg',
         lrc: ''
       },
-      
-      { name: 'Давай за',
+      {
+        name: 'Давай за',
         artist: '柳拜乐队',
         url: 'https://music.friend8.online/2026/04/b59e82ab925b1721e64df1cd79279708.mp3', 
         cover: 'https://img.friend8.online/2026/04/f6358dfd2393df34307939060e956a17.jpg', lrc: ''
+      },
+	  {
+        name: '夜夜夜',
+        artist: '橘子味',
+        url: 'https://music.friend8.online/2026/12/%E5%A4%9C%E5%A4%9C%E5%A4%9C.mp3', 
+        cover: 'https://p2.music.126.net/kY8GoHzy9Oxa4DPyqmPqNA==/109951171907082030.jpg', 
+		lrc: 'https://music.friend8.online/2026/12/%E5%A4%9C%E5%A4%9C%E5%A4%9C%E5%A4%9C-%E6%A9%98%E5%AD%90%E5%A6%B9.lrc'
       },
       // 占位歌曲（无真实链接会自动过滤）
       { name: '山海', artist: '草东没有派对', url: '', cover: '', lrc: '' },
