@@ -96,7 +96,7 @@ comments: true
       },
 	  {
         name: '蜉蝣志',
-        artist: '橘石岩',
+        artist: '石岩',
         url: 'https://music.friend8.online/2026/11/%E8%9C%89%E8%9D%A3%E5%BF%97.mp3', 
         cover: 'https://music.friend8.online/2026/11/%E8%9C%89%E8%9D%A3%E5%BF%97.jpg', 
 		lrc: 'https://music.friend8.online/2026/11/%E8%9C%89%E8%9D%A3%E5%BF%97.lrc'
