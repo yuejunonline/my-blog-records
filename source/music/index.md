@@ -95,6 +95,13 @@ comments: true
         cover: 'https://img.friend8.online/2026/04/f6358dfd2393df34307939060e956a17.jpg', lrc: ''
       },
 	  {
+        name: '蜉蝣志',
+        artist: '橘石岩',
+        url: 'https://music.friend8.online/2026/11/%E8%9C%89%E8%9D%A3%E5%BF%97.mp3', 
+        cover: 'https://music.friend8.online/2026/11/%E8%9C%89%E8%9D%A3%E5%BF%97.jpg', 
+		lrc: 'https://music.friend8.online/2026/11/%E8%9C%89%E8%9D%A3%E5%BF%97.lrc'
+      },
+	  {
         name: '夜夜夜',
         artist: '橘子味',
         url: 'https://music.friend8.online/2026/12/%E5%A4%9C%E5%A4%9C%E5%A4%9C.mp3', 
